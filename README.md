@@ -70,7 +70,7 @@ Generate a random secret:
 node -e "console.log(require('crypto').randomBytes(48).toString('hex'))"
 ```
 
-Paste the generated value into `JWT_SECRET` in `server/.env`. The default MongoDB address is `mongodb://127.0.0.1:27017/game_library`. If using Atlas, set `MONGODB_URI` to your own connection string. Keep `.env` private.
+Paste the generated value into `JWT_SECRET` in `server/.env`. The default MongoDB address is `mongodb://127.0.0.1:27017/game_library`. If using Atlas, set `MONGODB_URI` to your own connection string, for example `mongodb+srv://myUser:myPassword@cluster0.abcde.mongodb.net/game_library?retryWrites=true&w=majority`. If the password contains special characters such as `@`, write them URL-encoded (`@` becomes `%40`), and add your IP address in Atlas under "Network Access". Keep `.env` private.
 
 Start the backend (port 5050):
 

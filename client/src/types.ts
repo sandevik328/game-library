@@ -10,6 +10,7 @@ export interface User {
   email: string;
 }
 
+
 export interface Game {
   _id: string;
   title: string;
@@ -22,6 +23,7 @@ export interface Game {
   createdAt: string;
 }
 
+
 export interface GameInput {
   title: string;
   coverUrl: string;
@@ -31,6 +33,7 @@ export interface GameInput {
   status: string;
   rating: number | null;
 }
+
 
 export interface GameFilters {
   search: string;
